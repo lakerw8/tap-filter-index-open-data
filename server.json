@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "com.tapfilterindex/mcp",
-  "description": "US EPA UCMR 5 PFAS & SDWIS tap-water contaminant lookup joined with NSF/ANSI 53, 58, 401, P473 filter verification and 5-year TCO.",
+  "description": "EPA UCMR 5 PFAS & SDWIS tap-water lookup + NSF/ANSI 53/58/401/P473 filter verification & 5-yr TCO.",
   "version": "1.0.0",
   "remotes": [
     {
