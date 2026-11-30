@@ -1,0 +1,41 @@
+{
+  "name": "tapfilterindex-wave1-epa-nsf-ledger",
+  "title": "TapFilterIndex.com \u2014 US EPA UCMR 5 PFAS & SDWIS Joined with NSF/ANSI Filter 5-Year TCO",
+  "version": "2026.11.1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "homepage": "https://tapfilterindex.com/methodology",
+  "sources": [
+    {
+      "title": "US EPA UCMR 5 Occurrence Data",
+      "path": "https://www.epa.gov/system/files/other-files/2023-08/ucmr5-occurrence-data.zip"
+    },
+    {
+      "title": "US EPA Envirofacts SDWIS v2 API",
+      "path": "https://data.epa.gov/efservice"
+    },
+    {
+      "title": "Official NSF.org DWTU Certification Registry",
+      "path": "https://info.nsf.org/Certified/DWTU/Listings.asp"
+    }
+  ],
+  "resources": [
+    {
+      "name": "wave1_zip_water_ledgers",
+      "path": "wave1_zip_water_ledgers.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "wave1_nsf_certified_filters",
+      "path": "wave1_nsf_certified_filters.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

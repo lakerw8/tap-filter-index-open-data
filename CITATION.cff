@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you cite this public-record tap-water contaminant and NSF/ANSI 5-year filter TCO dataset, please cite it as below."
+title: "TapFilterIndex.com — US EPA UCMR 5 PFAS & SDWIS Joined with NSF/ANSI Filter 5-Year TCO (Wave-1 Open Data)"
+version: "2026.11.1"
+date-released: "2026-11-29"
+url: "https://tapfilterindex.com"
+repository-code: "https://github.com/lakerw8/tap-filter-index-open-data"
+license: "CC-BY-4.0"
+authors:
+  - name: "TapFilterIndex.com Public-Record Data Team"
+    website: "https://tapfilterindex.com/methodology"
+keywords:
+  - EPA UCMR 5
+  - PFAS
+  - EPA SDWIS
+  - NSF/ANSI 58
+  - NSF/ANSI 53
+  - drinking water quality
+  - water filter TCO

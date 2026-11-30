@@ -1,0 +1,5 @@
+runtime: "container"
+remote:
+  url: "https://tapfilterindex.com/api/mcp"
+name: "tapfilterindex-mcp"
+description: "US EPA UCMR 5 PFAS & SDWIS tap-water contaminant lookup joined with NSF/ANSI 53, 58, 401, P473 filter verification and 5-year TCO."
