@@ -3,6 +3,7 @@
 Primary US EPA **UCMR 5 PFAS & Lithium** and **EPA SDWIS v2** municipal tap-water contaminant detections joined by `PWSID <-> ZIP` with verified **NSF/ANSI 53, 58, 401, P473 & WQA** water filter certifications and **5-Year True Replacement Cartridge TCO**.
 
 - **Canonical Web Ledger:** https://tapfilterindex.com
+- **Official CERN Zenodo DOI (`CC-BY-4.0`):** [10.5281/zenodo.24673446](https://doi.org/10.5281/zenodo.24673446)
 - **Interactive NSF Cert # & 5-Yr TCO Verifier:** https://tapfilterindex.com/tco-calculator
 - **Methodology:** https://tapfilterindex.com/methodology
 - **Streamable HTTP MCP Server:** https://tapfilterindex.com/api/mcp (`com.tapfilterindex/mcp`)
